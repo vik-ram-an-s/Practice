@@ -1,2 +1,4 @@
 CS
 MECH
+CIVIL
+AI/AML
