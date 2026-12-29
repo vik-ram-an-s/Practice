@@ -2,3 +2,4 @@ CS
 MECH
 CIVIL
 AI/ML
+ECE
