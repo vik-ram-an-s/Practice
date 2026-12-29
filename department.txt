@@ -4,3 +4,8 @@ CIVIL
 AI/ML
 ECE
 EEE
+MCT
+IT
+MBA
+Blockchain
+ICE
